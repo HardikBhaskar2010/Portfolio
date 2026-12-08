@@ -134,7 +134,7 @@ story += [
 
 story += section('Summary')
 story.append(Paragraph(
-    'Full stack engineer building the Java and Spring Boot backend for children’s mutual-fund investing at '
+    'Full stack engineer working on the Java and Spring Boot backend for children’s mutual-fund investing at '
     'Nuberry. I picked up Java for this job and became a core contributor within five weeks. Outside work I build '
     'systems software and AI tools end to end: a governed browser runtime for AI agents, a Linux-based OS written '
     'from scratch, and multi-agent platforms on Google ADK. I write the design down before the code.',
@@ -148,8 +148,9 @@ story += [
               'Java 25, Spring Boot, Spring Modulith, PostgreSQL, Flyway, Redis Streams, JUnit 5, Testcontainers',
               S['meta']),
     *bullets([
-        'Shipped the backend for children’s mutual-fund investing, measured by 4 merged milestones across 9 merged '
-        'pull requests, by building BSE account setup, eNACH autopay mandates, SIPs and step-ups in Java 25 and Spring Boot.',
+        'Built the account setup, autopay and SIP features of the investing backend, measured by 4 merged milestones '
+        'across 9 merged pull requests, by implementing BSE client registration, eNACH autopay mandates, SIPs and '
+        'step-ups in Java 25 and Spring Boot.',
         'Became a core contributor within 5 weeks of picking up Java, measured by 135 of 714 commits and 279 of 925 Java '
         'source files on main, by learning Java and Spring Boot from scratch for the API.',
         'Backed each milestone with tests, measured by 82 test classes and 528 test methods merged to main, by writing '
@@ -232,7 +233,7 @@ story += bullets([
     'robotics competition.',
 ])
 
-story += section('Recognition')
+story += section('Hackathons and programs')
 story += bullets([
     'Google Cloud Gen AI Academy APAC 2026, Cohort 2 Hackathon (Google Cloud and Hack2skill), with AEGIS.',
     'Viksit Bharat Young Leaders Dialogue 2026 (Ministry of Youth Affairs and Sports, Government of India).',

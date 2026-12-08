@@ -123,8 +123,9 @@ export default function About() {
                     operating systems, native desktop binaries, and cinematic web experiences.
                   </motion.p>
                   <motion.p variants={fadeUp} className="font-ui text-body text-base leading-[1.9]">
-                    Since October 2026 I've been a <strong className="text-heading font-semibold">Full Stack Engineer at Nuberry</strong> (formerly taru.money),
-                    where I learned <strong className="text-heading font-semibold">Java and Spring Boot</strong> from scratch to build the backend
+                    I joined Nuberry (formerly taru.money) in October 2026 on the Flutter app and have been a{' '}
+                    <strong className="text-heading font-semibold">Full Stack Engineer</strong> there since November. I learned{' '}
+                    <strong className="text-heading font-semibold">Java and Spring Boot</strong> from scratch to work on the backend
                     for children's mutual-fund investing.
                   </motion.p>
                   <motion.p variants={fadeUp} className="font-ui text-body text-base leading-[1.9]">
