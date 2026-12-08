@@ -241,7 +241,8 @@ export function Hero() {
                           />
                           <div className="absolute inset-0 bg-gradient-to-t from-[var(--bg-base)]/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-2.5">
                             <span className="text-[10px] font-ui text-[var(--accent)] font-medium flex items-center gap-1">
-                              View Project →
+                              View Project
+                              <ArrowRight size={11} aria-hidden="true" />
                             </span>
                           </div>
                         </div>

@@ -429,7 +429,7 @@ export function ScrollFlow() {
               Chapter 2: Runtime
             </span>
             <h2 className="font-display italic text-heading text-3xl sm:text-4xl lg:text-5xl tracking-tight">
-              Autonomous browser workstation and native developer tooling.
+              A governed browser runtime for AI agents.
             </h2>
           </div>
 
@@ -437,15 +437,15 @@ export function ScrollFlow() {
             <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
               <div>
                 <h3 className="text-xl sm:text-2xl font-display font-semibold text-heading">
-                  KAGE (影)
+                  Arbelune
                 </h3>
                 <p className="text-sm font-mono text-cyan/80 mt-0.5">
-                  Developer-First Autonomous Browser & Workstation
+                  Governed actions. Verified outcomes. Humans in control.
                 </p>
               </div>
-              <HighlightPoint id="kage-runtime-anchor" color="#00E5FF" label="RUNTIME // KAGE BROWSER">
+              <HighlightPoint id="arbelune-runtime-anchor" color="#00E5FF" label="RUNTIME // ARBELUNE">
                 <div
-                  id="kage-runtime-anchor"
+                  id="arbelune-runtime-anchor"
                   className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#030d1a]/80 border border-white/10 text-cyan text-xs font-mono"
                 >
                   <span className="w-2 h-2 rounded-full bg-cyan animate-pulse" />
@@ -457,7 +457,7 @@ export function ScrollFlow() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-6">
               <div className="lg:col-span-7 space-y-4">
                 <p className="text-sm sm:text-base text-text-secondary leading-relaxed font-ui">
-                  Independent desktop browser and instrumentation workstation fusing web standards execution, deep runtime DevTools, and an autonomous AI agent into a singular developer environment.
+                  Open-source desktop browser runtime (formerly KAGE) where every AI agent action passes a policy gate, every outcome is checked against the live page, and a human can take over or stop the agent at any moment.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
@@ -502,8 +502,8 @@ export function ScrollFlow() {
               <div className="lg:col-span-5">
                 <div className="relative rounded-xl border border-white/10 overflow-hidden bg-card/60 aspect-[16/10] shadow-xl">
                   <img
-                    src="/images/project-kage.webp"
-                    alt="KAGE Browser interface"
+                    src="/images/project-arbelune.webp"
+                    alt="Arbelune, browser for builders"
                     className="w-full h-full object-cover"
                     loading="lazy"
                     decoding="async"
@@ -515,12 +515,12 @@ export function ScrollFlow() {
             </div>
 
             <a
-              href="https://github.com/HardikBhaskar2010/Kage"
+              href="https://arbelune.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-xs font-mono text-heading hover:text-cyan transition-colors"
             >
-              <span>Inspect KAGE architecture</span>
+              <span>Visit Arbelune</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
             </a>
           </div>

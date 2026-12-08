@@ -1,6 +1,7 @@
 import { useRef, useState, useEffect } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
 import { projects } from '@/data/projects';
 
 const images = projects.map(p => ({
@@ -90,7 +91,8 @@ function MarqueeCard({ item, index }: { item: { slug: string; src: string; fallb
               <p className="font-display italic text-lg text-heading mt-0.5">{item.title}</p>
             </div>
             <span className="font-ui text-xs text-cyan flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity delay-75">
-              Explore →
+              Explore
+              <ArrowRight size={13} aria-hidden="true" />
             </span>
           </div>
         </div>

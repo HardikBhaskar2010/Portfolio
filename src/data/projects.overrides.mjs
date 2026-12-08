@@ -12,6 +12,7 @@
 //
 // Only include fields you want to manually override: everything else is
 // auto-derived from GitHub API data or the repo's asset files.
+import { readFileSync } from 'node:fs';
 
 export const overrides = {
 
@@ -88,21 +89,24 @@ export const overrides = {
     fallbackImage: '/images/project-vectoris.webp',
   },
 
-  // ── KAGE ────────────────────────────────────────────────────────────────
-  'kage': {
-    title:         'KAGE (影)',
-    subtitle:      'Developer-First Autonomous Browser & Workstation',
+  // ── ARBELUNE (formerly KAGE) ────────────────────────────────────────────
+  'arbelune': {
+    // The repo's assets/description.md still carries the old KAGE name, so the curated copy wins.
+    longDescription: readFileSync(new URL('../../public/descriptions/arbelune.md', import.meta.url), 'utf8').trim(),
+    title:         'Arbelune',
+    subtitle:      'Governed Browser Runtime for AI Agents',
+    description:   'Arbelune (formerly KAGE): open-source browser runtime for AI agents with governed actions, verified outcomes, and human takeover. Built with Tauri v2 (Rust), Chromium (CEF), and React.',
     category:      'Systems & Browser',
     tag:           'Browser / Rust',
     year:          '2026',
     featured:      true,
     tools:         ['Tauri v2', 'Rust', 'Chromium (CEF)', 'React 18', 'TypeScript', 'CDP', 'SQLite'],
-    link:          'https://github.com/HardikBhaskar2010/Kage',
-    repoUrl:       'https://github.com/HardikBhaskar2010/Kage',
+    link:          'https://arbelune.vercel.app',
+    repoUrl:       'https://github.com/HardikBhaskar2010/Arbelune',
     color:         '#60758E',
-    image:         '/images/project-kage.webp',
-    heroImage:     '/images/project-kage.webp',
-    fallbackImage: '/images/project-kage.webp',
+    image:         '/images/project-arbelune.webp',
+    heroImage:     '/images/project-arbelune.webp',
+    fallbackImage: '/images/project-arbelune.webp',
   },
 
 };

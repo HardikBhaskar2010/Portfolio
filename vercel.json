@@ -24,6 +24,11 @@
       "permanent": true
     },
     {
+      "source": "/projects/kage",
+      "destination": "/projects/arbelune",
+      "permanent": true
+    },
+    {
       "source": "/project/:slug",
       "destination": "/projects/:slug",
       "permanent": true

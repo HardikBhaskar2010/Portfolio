@@ -1,5 +1,6 @@
 import { useEffect, useState, useRef, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { ArrowRight } from 'lucide-react';
 import {
   playApertureSplitSound,
   playSystemReadyChime,
@@ -275,7 +276,7 @@ export function IntroScreen({ onComplete }: IntroScreenProps) {
                 >
                   <span>SKIP</span>
                   <span className="text-[9px] text-muted/60 group-hover:text-cyan/80">[ESC]</span>
-                  <span className="transition-transform duration-200 group-hover:translate-x-0.5">→</span>
+                  <ArrowRight size={11} className="transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true" />
                 </button>
               </div>
             </div>

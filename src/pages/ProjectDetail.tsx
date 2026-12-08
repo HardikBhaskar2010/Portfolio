@@ -337,8 +337,9 @@ export default function ProjectDetail() {
         <div className="text-center p-8">
           <p className="font-display italic text-6xl text-heading mb-4">404</p>
           <p className="font-ui text-body mb-6">Project not found.</p>
-          <Link to="/projects" className="font-ui text-sm text-cyan link-underline">
-            ← Back to all projects
+          <Link to="/projects" className="inline-flex items-center gap-1.5 font-ui text-sm text-cyan link-underline">
+            <ArrowLeft size={14} aria-hidden="true" />
+            Back to all projects
           </Link>
         </div>
       </div>

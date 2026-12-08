@@ -17,7 +17,7 @@ import { pageEnter, stagger, fadeUp, fadeLeft, fadeRight, scaleIn } from '@/lib/
 import { Seo, SITE_URL, buildPersonJsonLd, buildBreadcrumbJsonLd, buildFaqJsonLd } from '@/lib/seo';
 import { HighlightPoint } from '@/components/ui/HighlightPoint';
 import { getToolIcon } from '@/components/ui/ToolIcon';
-import { Video, Bot, Sparkles, Box, Zap, Compass } from 'lucide-react';
+import { Video, Bot, Sparkles, Box, Zap, Compass, Download, ArrowUpRight } from 'lucide-react';
 import { track } from '@/lib/analytics';
 
 export default function About() {
@@ -123,6 +123,11 @@ export default function About() {
                     operating systems, native desktop binaries, and cinematic web experiences.
                   </motion.p>
                   <motion.p variants={fadeUp} className="font-ui text-body text-base leading-[1.9]">
+                    Since October 2026 I've been a <strong className="text-heading font-semibold">Full Stack Engineer at Nuberry</strong> (formerly taru.money),
+                    where I learned <strong className="text-heading font-semibold">Java and Spring Boot</strong> from scratch to build the backend
+                    for children's mutual-fund investing.
+                  </motion.p>
+                  <motion.p variants={fadeUp} className="font-ui text-body text-base leading-[1.9]">
                     I engineer native desktop platforms with <strong className="text-heading font-semibold">Rust</strong> and Tauri v2 (<Link to="/projects/vectoris" className="text-cyan underline underline-offset-4 hover:text-cyan/80 transition-colors">Vectoris</Link>),
                     bare-metal x86_64 operating system kernels in <strong className="text-heading font-semibold">C / C++</strong> and Assembly (<Link to="/projects/mahinaos" className="text-cyan underline underline-offset-4 hover:text-cyan/80 transition-colors">MahinaOS</Link>),
                     autonomous multi-agent decision intelligence platforms in <strong className="text-heading font-semibold">Python</strong> and Google ADK 2.0 (<Link to="/projects/aegis-decision-intelligence-platform" className="text-cyan underline underline-offset-4 hover:text-cyan/80 transition-colors">AEGIS</Link> &amp; <Link to="/projects/veronica-ai" className="text-cyan underline underline-offset-4 hover:text-cyan/80 transition-colors">Veronica AI</Link>),
@@ -143,7 +148,8 @@ export default function About() {
                       onClick={() => track.downloadDossier('about')}
                       className="inline-flex items-center gap-1.5 font-mono text-xs text-white/80 hover:text-white bg-white/5 hover:bg-white/10 px-3 py-1.5 rounded-full border border-white/10 transition-colors"
                     >
-                      <span>Download Portfolio Dossier (PDF) ↓</span>
+                      <span>Download Portfolio Dossier (PDF)</span>
+                      <Download size={12} aria-hidden="true" />
                     </a>
                   </motion.div>
                 </motion.div>
@@ -180,7 +186,22 @@ export default function About() {
                       <div className="flex flex-col md:flex-row md:items-start justify-between gap-2 mb-3">
                         <div>
                           <h3 className="font-heading font-bold text-heading text-lg">{exp.role}</h3>
-                          <p className="font-ui text-sm text-cyan">{exp.company}</p>
+                          {exp.companyUrl ? (
+                            <a
+                              href={exp.companyUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1 font-ui text-sm text-cyan hover:underline underline-offset-4"
+                            >
+                              {exp.company}
+                              <ArrowUpRight size={13} aria-hidden="true" />
+                            </a>
+                          ) : (
+                            <p className="font-ui text-sm text-cyan">{exp.company}</p>
+                          )}
+                          {exp.previousRole && (
+                            <p className="font-ui text-xs text-muted mt-1">Previously: {exp.previousRole}</p>
+                          )}
                         </div>
                         <span className="font-mono text-xs text-muted bg-tag border border-border px-3 py-1 rounded-full">
                           {exp.period}
@@ -189,6 +210,16 @@ export default function About() {
                       <p className="font-ui text-sm text-body leading-relaxed max-w-[520px]">
                         {exp.description}
                       </p>
+                      {exp.highlights && exp.highlights.length > 0 && (
+                        <ul className="mt-4 flex flex-col gap-2.5 max-w-[600px]">
+                          {exp.highlights.map((h) => (
+                            <li key={h} className="flex items-start gap-3 font-ui text-sm text-body leading-relaxed">
+                              <span aria-hidden="true" className="mt-[9px] w-1 h-1 rounded-full bg-cyan opacity-70 flex-shrink-0" />
+                              <span>{h}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
                     </motion.div>
                   ))}
                 </div>

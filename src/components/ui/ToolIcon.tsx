@@ -26,6 +26,12 @@ import {
   Kanban,
   GitBranch,
   Star,
+  Coffee,
+  Leaf,
+  DatabaseZap,
+  Workflow,
+  FlaskConical,
+  Smartphone,
 } from 'lucide-react';
 
 const SZ = 18;
@@ -49,6 +55,18 @@ export function getToolIcon(name: string, customSize?: number): ReactNode {
       return <Code2 size={iconSize} color={ACCENT} strokeWidth={1.75} />;
     case 'SQL & BigQuery':
       return <Database size={iconSize} color={ACCENT} strokeWidth={1.75} />;
+    case 'Java':
+      return <Coffee size={iconSize} color={ACCENT} strokeWidth={1.75} />;
+
+    // ── Backend ───────────────────────────────────────────────
+    case 'Spring Boot':
+      return <Leaf size={iconSize} color={ACCENT} strokeWidth={1.75} />;
+    case 'PostgreSQL & Flyway':
+      return <DatabaseZap size={iconSize} color={ACCENT} strokeWidth={1.75} />;
+    case 'Redis Streams':
+      return <Workflow size={iconSize} color={ACCENT} strokeWidth={1.75} />;
+    case 'JUnit & Testcontainers':
+      return <FlaskConical size={iconSize} color={ACCENT} strokeWidth={1.75} />;
 
     // ── Design ────────────────────────────────────────────────
     case 'Figma':
@@ -63,6 +81,8 @@ export function getToolIcon(name: string, customSize?: number): ReactNode {
     // ── Development ───────────────────────────────────────────
     case 'React':
       return <Atom size={iconSize} color={ACCENT} strokeWidth={1.75} />;
+    case 'Flutter':
+      return <Smartphone size={iconSize} color={ACCENT} strokeWidth={1.75} />;
     case 'Tauri v2':
       return <Terminal size={iconSize} color={ACCENT} strokeWidth={1.75} />;
     case 'Next.js':

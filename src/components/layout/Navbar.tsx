@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Volume2, VolumeX, Play, Pause } from 'lucide-react';
+import { Menu, X, Volume2, VolumeX, Play, Pause, Download } from 'lucide-react';
 
 const GithubIcon = ({ size = 14 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -286,7 +286,7 @@ export function Navbar() {
                 title="Download Executive Portfolio Dossier (PDF)"
               >
                 <span>CV</span>
-                <span className="text-[var(--accent)] text-[9px]">↓</span>
+                <Download size={10} className="text-[var(--accent)]" aria-hidden="true" />
               </motion.a>
 
               {/* Single Contact CTA in Navbar with Status Available Dot */}
@@ -398,7 +398,7 @@ export function Navbar() {
                     className="inline-flex flex-1 items-center justify-between font-ui text-xs uppercase tracking-widest text-[var(--text-primary)] bg-white/5 border border-white/15 px-5 py-2.5 rounded-full"
                   >
                     <span>Download CV / Dossier (PDF)</span>
-                    <span className="text-[var(--accent)] text-sm">↓</span>
+                    <Download size={14} className="text-[var(--accent)]" aria-hidden="true" />
                   </a>
 
                   <button

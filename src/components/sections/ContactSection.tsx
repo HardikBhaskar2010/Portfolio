@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { ArrowRight, Mail, ExternalLink, Calendar } from 'lucide-react';
+import { ArrowRight, Mail, ExternalLink, Calendar, Sparkle, TriangleAlert } from 'lucide-react';
 import { SectionLabel } from '@/components/ui/SectionLabel';
 import { Button } from '@/components/ui/Button';
 import { stagger, fadeUp, scaleIn } from '@/lib/motion';
@@ -281,11 +281,11 @@ export function ContactSection() {
                   className="flex flex-col items-center justify-center py-16 gap-5 text-center"
                 >
                   <motion.span
-                    className="text-5xl"
+                    className="text-cyan"
                     animate={{ scale: [1, 1.15, 1] }}
                     transition={{ duration: 0.6, ease: 'easeOut' }}
                   >
-                    ✦
+                    <Sparkle size={44} strokeWidth={1.5} aria-hidden="true" />
                   </motion.span>
                   <h3 className="font-display italic text-3xl text-heading">Message sent!</h3>
                   <p className="font-ui text-sm text-body max-w-[280px]">
@@ -368,9 +368,10 @@ export function ContactSection() {
                     <motion.p
                       initial={{ opacity: 0, y: -6 }}
                       animate={{ opacity: 1, y: 0 }}
-                      className="font-ui text-xs text-red-400 bg-red-500/10 border border-red-500/20 rounded-lg px-4 py-2.5 text-center"
+                      className="flex items-center justify-center gap-2 font-ui text-xs text-red-400 bg-red-500/10 border border-red-500/20 rounded-lg px-4 py-2.5 text-center"
                     >
-                      ⚠ {error}
+                      <TriangleAlert size={14} className="flex-shrink-0" aria-hidden="true" />
+                      {error}
                     </motion.p>
                   )}
 
@@ -401,9 +402,10 @@ export function ContactSection() {
                       href="https://calendly.com/lunakitsune/30min"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-cyan hover:underline underline-offset-4"
+                      className="inline-flex items-center gap-1 text-cyan hover:underline underline-offset-4"
                     >
-                      Book 30 min here →
+                      Book 30 min here
+                      <ArrowRight size={13} aria-hidden="true" />
                     </a>
                   </p>
                 </form>
