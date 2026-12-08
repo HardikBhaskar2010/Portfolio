@@ -12,7 +12,6 @@
 //
 // Only include fields you want to manually override: everything else is
 // auto-derived from GitHub API data or the repo's asset files.
-import { readFileSync } from 'node:fs';
 
 export const overrides = {
 
@@ -91,8 +90,6 @@ export const overrides = {
 
   // ── ARBELUNE (formerly KAGE) ────────────────────────────────────────────
   'arbelune': {
-    // The repo's assets/description.md still carries the old KAGE name, so the curated copy wins.
-    longDescription: readFileSync(new URL('../../public/descriptions/arbelune.md', import.meta.url), 'utf8').trim(),
     title:         'Arbelune',
     subtitle:      'Governed Browser Runtime for AI Agents',
     description:   'Arbelune (formerly KAGE): open-source browser runtime for AI agents with governed actions, verified outcomes, and human takeover. Built with Tauri v2 (Rust), Chromium (CEF), and React.',
